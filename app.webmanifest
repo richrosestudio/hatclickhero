@@ -1,0 +1,25 @@
+{
+ "id": "/",
+ "name": "Hat Click Hero",
+ "short_name": "Hat Click Hero",
+ "description": "A pixel football career. Start on a village pitch at 17 and see how far you get.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1b182e",
+ "theme_color": "#1b182e",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-round.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
