@@ -2,7 +2,7 @@
  "id": "/",
  "name": "Hat Click Hero",
  "short_name": "Hat Click Hero",
- "description": "A pixel football career. Start on a village pitch at 17 and see how far you get.",
+ "description": "A pixel football career. From a village pitch to the World Cup. Free, no sign-up.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
